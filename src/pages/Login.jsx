@@ -27,7 +27,7 @@ const Login = () => {
         try {
             const response = await localAPI.post("/login", {
                 email: dados.email,
-                password: dados.senha // Ajuste para "senha" se o seu backend esperar esse nome
+                password: dados.password // Ajuste para "senha" se o seu backend esperar esse nome
             });
 
             const tokenRecebido = response.data.token || response.data.data?.token;
@@ -50,7 +50,7 @@ const Login = () => {
         <LoginContainer>
             <LoginCard>
                 <h3>Acesse sua conta</h3>
-                <p className="subtitulo">Novo cliente? Então registre-se aqui.</p>
+                <p className="subtitulo">Olá !  Seja bem-vindo  .</p>
 
                 <form onSubmit={handleSubmit(logar)}>
                     <FormGroup>
@@ -74,7 +74,7 @@ const Login = () => {
                                 id="senha"
                                 type={mostrarSenha ? 'text' : 'password'}
                                 placeholder="Insira sua senha"
-                                {...register('senha', { required: true })}
+                                {...register('password', { required: true })}
                             />
                         </IconField>
                     </FormGroup>

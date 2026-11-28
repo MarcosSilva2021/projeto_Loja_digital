@@ -63,7 +63,7 @@ Este é um frontend de uma loja online com todas as funcionalidades de uma e-com
 │   │   ├── GlobalStyles.jsx
 │   │   └── LoginStyles.jsx
 │   ├── App.jsx
-└── index.js
+└── main.jsx
 
 ```
 
