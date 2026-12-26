@@ -30,6 +30,14 @@ const Login = () => {
                 password: dados.password // Ajuste para "senha" se o seu backend esperar esse nome
             });
 
+            //enviar json -26-25
+            const formData = await localAPI("/login", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+            });
+
             const tokenRecebido = response.data.token || response.data.data?.token;
 
             if (tokenRecebido) {
